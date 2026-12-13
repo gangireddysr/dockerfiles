@@ -50,3 +50,33 @@ ADD is also like COPY to copy the content inside the image. But ADD has 2 extra 
 
 1. It can directly fetch the content from internet
 2. It can directly untar the file inside container/image
+
+
+# CMD ENTRYPOINT
+
+1. CMD instruction can be overriden.
+2. ENTRYPOINT can't be overriden, if we try it will go and append that leads to failure
+3. CMD can be used to supply the default args to ENTRYPOINT. You can always override the default args at run time
+
+# ARG
+
+ARG can be the first instruction in an exceptional case i.e to supply the version to the base image.. after FROM instruction we can't access ARG variable
+
+# ARG vs ENV
+
+1. ENV is used to supply the key value pairs for the container/runtime
+2. ARG is used to supply the values to variables at build time.
+3. ARG can't be accessible inside container.
+
+
+# USER
+
+Default user to run the container
+
+# WORKDIR 
+
+Working directory for the container/image
+
+# ONBUILD
+
+Force the users to follow ONBUILD instructions while using some image
