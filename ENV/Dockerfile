@@ -1,2 +1,2 @@
 FROM almalinux:10
-ENV COURSE = "DOCKER" \
+ENV COURSE = "DOCKER"
